@@ -1,0 +1,27 @@
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# MAMP/Local Server temporary logs and configs
+mamp/
+*host.conf
+*.log
+*.sqlite
+
+# Database dump files
+*.sql
+*.sql.gz

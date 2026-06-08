@@ -128,7 +128,7 @@ $userEmail = $_SESSION['email'] ?? ' ';
 
 <footer class="dark-footer">
   <div class="container">
-    <p>&copy; 2025 MindWell</p>
+    <p>&copy; <?= date('Y') ?> MindWell</p>
     <nav>
       <span>Accessibility</span>
       <span>Privacy</span>

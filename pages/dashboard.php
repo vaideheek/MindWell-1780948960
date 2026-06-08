@@ -11,7 +11,7 @@ $userName = $_SESSION['user_name'] ?? 'User';
 $userEmail = $_SESSION['email'] ?? ' ';
 ?>
 
-<main class="container py-3">
+<div class="container py-3">
   <!-- Breadcrumb -->
   <nav aria-label="breadcrumb" class="mb-3 small">
     <ol class="breadcrumb">
@@ -19,7 +19,7 @@ $userEmail = $_SESSION['email'] ?? ' ';
       <li class="breadcrumb-item active" aria-current="page">Dashboard</li>
     </ol>
   </nav>
-</main>
+</div>
 
 <section class="welcome text-center my-1">
   <h1>Hello, <?= htmlspecialchars($userName) ?> 👋</h1>
@@ -108,10 +108,3 @@ $userEmail = $_SESSION['email'] ?? ' ';
 
 
 
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-MINDWELL-X"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'UA-MINDWELL-X');
-</script>

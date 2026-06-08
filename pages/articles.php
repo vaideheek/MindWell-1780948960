@@ -45,11 +45,11 @@ $totalPages = ceil($total / $perPage);
   <!-- Search + Filters -->
   <div class="mb-3 d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
   <!-- Search -->
-  <input type="search" class="form-control mb-2 mb-md-0" placeholder="Search..." style="max: width 100%;">
+  <input type="search" class="form-control mb-2 mb-md-0" placeholder="Search..." style="max-width: 100%;">
   </div> 
   <div class="d-flex flex-wrap justify-content-between w-100" style="margin-bottom: 20px;">
     <!-- Filters -->
-    <div class="d-flex flex-wrap gap-2 small text-muted align-items-center" style>
+    <div class="d-flex flex-wrap gap-2 small text-muted align-items-center">
       <span class="fw-semibold">Filters:</span>
       <span class="chip">Topic</span>
       <span class="chip">Level</span>

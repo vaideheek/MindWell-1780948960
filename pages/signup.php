@@ -32,7 +32,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $errors[] = "Email is already registered.";
       } else {
         $hash = password_hash($password, PASSWORD_DEFAULT);
-        $id = bin2hex(random_bytes(16)); // or use a UUID generator
         $stmt = $pdo->prepare("INSERT INTO users (full_name, email, password_hash) VALUES (?, ?, ?)");
         $stmt->execute([$name, $email, $hash]);
         header('Location: ?p=signin&registered=1');

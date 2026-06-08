@@ -15,7 +15,6 @@ require_once __DIR__ . '/../config.php';
 
   <div class="text-center mb-5">
     <h1 class="fw-bold display-5">About MindWell</h1>
-    <h1>Articles</h1>
     <p class="lead text-muted">Designed with care, backed by research, and built for students.</p>
   </div>
 
