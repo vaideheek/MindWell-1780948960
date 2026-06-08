@@ -1,0 +1,38 @@
+HOME
+├── Articles
+│   ├── Article Listing
+│   └── Individual Article Page
+│
+├── Resources
+│   ├── Crisis Lines
+│   ├── Verified External Resources
+│   ├── Downloadables
+│   ├── Audio Guides
+│   └── Additional Support Links
+│
+├── FAQ
+│   └── Common Questions
+│
+├── About
+│   ├── Research Project
+│   ├── Accessibility Commitments
+│   └── Disclaimer & Ethics Notice
+│
+├── Contact
+│   └── Feedback Form
+│
+└── Dashboard (Sign-in required)
+    ├── Continue Reading
+    ├── Saved Items
+    ├── Recommended Reads
+    ├── Recently Viewed
+    └── Edit Profile
+        ├── Profile
+        ├── Notifications
+        ├── Privacy
+        ├── Security
+        ├── Accessibility
+        └── Delete Account
+
+Footer (Global Navigation)
+Accessibility · Privacy · Terms · Contact

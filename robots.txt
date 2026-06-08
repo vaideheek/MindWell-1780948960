@@ -1,0 +1,14 @@
+# robots.txt for MindWell
+# Controls which pages search engines can crawl
+
+User-agent: *
+Disallow: /?p=signin
+Disallow: /?p=signup
+Disallow: /?p=settings
+Disallow: /?p=dashboard
+Disallow: /?p=dashboard-dark
+Allow: /
+
+# Point to sitemap (update domain when deployed)
+
+Sitemap: http://localhost:8888/mindwell/sitemap.xml
